@@ -1,23 +1,25 @@
 # SDK Size — iOS (arm64)
 
-_SDK version: 100.20.0_
+_SDK version: 100.21.0_
+
+_App Store sizes for current iPhones (@3x assets)._
 
 ## Individual Framework Impacts
 
-| Package                   | Base                           | Download Size Δ     | Install Size Δ      |
-|---------------------------|--------------------------------|----------------------|----------------------|
-| EntrustIdv                | Sample Native App (0.03 MB)    | 1.42 MB              | 3.90 MB              |
-| BiometricToken            | EntrustIdv (1.44 MB)           | 24.7 KB              | 115.0 KB             |
-| Consent                   | EntrustIdv (1.44 MB)           | 79.5 KB              | 246.0 KB             |
-| Document                  | EntrustIdv (1.44 MB)           | 1011.6 KB            | 1.92 MB              |
-| EntrustIdvTrial           | EntrustIdv (1.44 MB)           | 54.8 KB              | 164.3 KB             |
-| FaceMotion                | EntrustIdv (1.44 MB)           | 303.6 KB             | 908.8 KB             |
-| FacePhoto                 | EntrustIdv (1.44 MB)           | 161.1 KB             | 567.7 KB             |
-| NFC                       | EntrustIdv (1.44 MB)           | 2.32 MB              | 5.97 MB              |
-| Retry                     | EntrustIdv (1.44 MB)           | 26.5 KB              | 117.1 KB             |
-| Welcome                   | EntrustIdv (1.44 MB)           | 59.1 KB              | 166.4 KB             |
-| OpenSSL 3.6.2000 (SPM)    | EntrustIdv (1.44 MB)           | 1.94 MB              | 4.88 MB              |
-| NFC excluding OpenSSL     | EntrustIdv + OpenSSL (3.38 MB) | 392.7 KB             | 1.09 MB              |
+| Package                   | Base                 | Download Size Δ     | Install Size Δ      |
+|---------------------------|----------------------|----------------------|----------------------|
+| EntrustIdv                | Sample Native App    | 1.43 MB              | 3.92 MB              |
+| BiometricToken            | EntrustIdv           | 24.7 KB              | 115.0 KB             |
+| Consent                   | EntrustIdv           | 70.9 KB              | 238.7 KB             |
+| Document                  | EntrustIdv           | 1009.3 KB            | 1.93 MB              |
+| EntrustIdvTrial           | EntrustIdv           | 45.9 KB              | 157.0 KB             |
+| FaceMotion                | EntrustIdv           | 294.4 KB             | 901.4 KB             |
+| FacePhoto                 | EntrustIdv           | 152.3 KB             | 560.3 KB             |
+| NFC                       | EntrustIdv           | 2.31 MB              | 5.96 MB              |
+| Retry                     | EntrustIdv           | 26.5 KB              | 117.1 KB             |
+| Welcome                   | EntrustIdv           | 50.2 KB              | 159.0 KB             |
+| OpenSSL 3.6.2000 (SPM)    | EntrustIdv           | 1.94 MB              | 4.88 MB              |
+| NFC excluding OpenSSL     | EntrustIdv + OpenSSL | 384.1 KB             | 1.08 MB              |
 
 > **Note on OpenSSL**
 >
@@ -35,12 +37,16 @@ _SDK version: 100.20.0_
 Totals are the **full impact on your app** (relative to a sample native app), each measured as
 a whole app.
 
-| Combination                                   | Download Size Δ | Install Size Δ |
-|-----------------------------------------------|-----------------|-----------------|
-| EntrustIdv                                    | 1.42 MB         | 3.90 MB         |
-| EntrustIdv + Document                         | 2.40 MB         | 5.82 MB         |
-| EntrustIdv + Document + FacePhoto             | 2.41 MB         | 6.13 MB         |
-| EntrustIdv + Document + FaceMotion            | 2.66 MB         | 6.57 MB         |
-| EntrustIdv + Document + NFC                   | 4.69 MB         | 11.66 MB        |
-| EntrustIdv + Document + NFC + FacePhoto       | 4.80 MB         | 12.08 MB        |
-| EntrustIdv + Document + NFC + FaceMotion      | 4.83 MB         | 12.30 MB        |
+NFC links OpenSSL (1.94 MB download / 4.88 MB install). Clients who already ship OpenSSL, or who
+opt out of bundling it with NFC, can use the **excl. OpenSSL** columns. Only combinations that
+include NFC are affected; all other combinations are unchanged.
+
+| Combination                                   | Download Size Δ | Install Size Δ | Download Δ, excl. OpenSSL | Install Δ, excl. OpenSSL |
+|-----------------------------------------------|-----------------|-----------------|---------------------------|---------------------------|
+| EntrustIdv                                    | 1.43 MB         | 3.92 MB         | 1.43 MB                   | 3.92 MB                   |
+| EntrustIdv + Document                         | 2.42 MB         | 5.85 MB         | 2.42 MB                   | 5.85 MB                   |
+| EntrustIdv + Document + FacePhoto             | 2.54 MB         | 6.27 MB         | 2.54 MB                   | 6.27 MB                   |
+| EntrustIdv + Document + FaceMotion            | 2.68 MB         | 6.61 MB         | 2.68 MB                   | 6.61 MB                   |
+| EntrustIdv + Document + NFC                   | 4.70 MB         | 11.69 MB        | 2.76 MB                   | 6.81 MB                   |
+| EntrustIdv + Document + NFC + FacePhoto       | 4.82 MB         | 12.11 MB        | 2.88 MB                   | 7.23 MB                   |
+| EntrustIdv + Document + NFC + FaceMotion      | 4.96 MB         | 12.44 MB        | 3.02 MB                   | 7.56 MB                   |

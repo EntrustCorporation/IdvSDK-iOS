@@ -1,3 +1,30 @@
+## 100.21.0
+
+### Added
+
+- Added a new NFC variant NFCEmbeddedOpenSSL which links OpenSSL statically
+
+### Changed
+
+- `IdvErrorType` now has `String` raw values that match the Android `ErrorType` names, for example `IdvErrorType.apiError.rawValue == "ApiError"`. When encoded to JSON, `IdvError.type` is that string (`"type":"ApiError"`) instead of a nested object (`"type":{"apiError":{}}`), the same as Android and the Capture API schema.
+
+### Fixed
+
+- The info, neutral and warning banners now show the design system's information icon instead of the system `info.circle` symbol.
+- Fix a rare crash when a Motion or document video recording is restarted or cancelled
+- Fixed NFC failing to start for custom documents
+- Used the classified type of custom documents for NFC reading
+- Fixed VoiceOver announcements of document quality warnings
+- Added VoiceOver announcement of the document scanning status
+- Hid the NFC scan progress dots while VoiceOver is active
+- Improved VoiceOver accessibility of the document upload screen
+- Fixed VoiceOver not reading the result count in the country search
+- Fix a crash when tapping two document types at the same time, or the same one repeatedly, on the document selection screen
+- Fix crashes that could occur while reading a document's NFC chip
+- Fix links in custom text not showing as tappable links in list items, such as the tips on the document intro screen
+- Declared the OpenSSL file timestamp API in the NFCEmbeddedOpenSSL manifest
+- Fixed the `navigation` configuration being ignored by native capture modules.
+
 ## 100.20.0
 
 ### Changed
@@ -104,6 +131,8 @@
 - NFC scanning now correctly handles all document types identified as NFC-capable.
 - Fixed an issue where document capture could show a connection error when the document video failed to record.
 - Hosted capture modules now run in a non-persistent WebKit data store, and SDK network requests no longer write to the on-disk URL cache, so no session data is left in the app's container.
+- Released frameworks no longer embed absolute file paths from the machine that built them.
+- Debug symbols now ship as a separate `<Framework>-<version>.dSYMs.zip` download instead of inside the xcframework.
 
 ## 100.14.2
 
