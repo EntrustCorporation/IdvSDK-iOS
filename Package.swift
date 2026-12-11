@@ -156,108 +156,108 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AnalyticsEventsCore",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsCore-100.21.0.xcframework.zip",
-            checksum: "07313061a343a0bbb5a4d5eb860c844e02079f3cfef4548cabff10b60df39371"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsCore-100.21.1.xcframework.zip",
+            checksum: "e8918cb0d2e779779fcda2bc6cfdbda2ba23f1ac8f4961951e696aa4341cfaaa"
         ),
         .binaryTarget(
             name: "AnalyticsEventsFace",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsFace-100.21.0.xcframework.zip",
-            checksum: "9b32c00237e4a5cf0fcbd0a5cd0a7866a0df452f37673fb60825723b86bf02d3"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsFace-100.21.1.xcframework.zip",
+            checksum: "433490c120b2bed3217ef8c840df62a52ce3504c7041f6d09fc99a1e14f86bba"
         ),
         .binaryTarget(
             name: "AnalyticsEventsDocument",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsDocument-100.21.0.xcframework.zip",
-            checksum: "da489db1d6ebac04ab2004011f5994946f8d813c5ca0419a3310846164900b07"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsDocument-100.21.1.xcframework.zip",
+            checksum: "d1bc1f8eb61fef43b471f167c6a3cbb0e3df2f0e0d280a79b1e2201e192a9a28"
         ),
         .binaryTarget(
             name: "AnalyticsEventsNFC",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsNFC-100.21.0.xcframework.zip",
-            checksum: "f250b6d2ed69c946e3b6e85475c097a92f112f06a205e89e3aebad414cc0adae"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/AnalyticsEventsNFC-100.21.1.xcframework.zip",
+            checksum: "f74ae56864b59f564ceea9c743b55b76afc8de2f3f3a78a3de575fa1ca4ef813"
         ),
         .binaryTarget(
             name: "CaptureContract",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/CaptureContract-100.21.0.xcframework.zip",
-            checksum: "1dc7ae706e224c15c1169398651c2b743249e02d9dc9426db3f48b341c1672aa"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/CaptureContract-100.21.1.xcframework.zip",
+            checksum: "7521479ba89baa0202a196cb37df84a87c546f833bb7a09901496dfa6e64743c"
         ),
         .binaryTarget(
             name: "Core",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Core-100.21.0.xcframework.zip",
-            checksum: "c7c6470fb9210377651eb2f0e08f7b2921fbd688c57a461a88fda086559b42c6"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Core-100.21.1.xcframework.zip",
+            checksum: "fb3f2e33c33b19c9a9626e428eaae6dc3162ab89b6aaa77d1d5a26ff50ddb0f3"
         ),
         .binaryTarget(
             name: "DeviceSecurity",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/DeviceSecurity-100.21.0.xcframework.zip",
-            checksum: "b4e15027b3e6ba41d299b065fb8589b2119affd63ff4e39a178d7450405cf08d"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/DeviceSecurity-100.21.1.xcframework.zip",
+            checksum: "d2d08d1aae074f16c21e9eedc7cf7c32903c4e50b7ba38132f35d706cb3547c0"
         ),
         .binaryTarget(
             name: "EntrustCaptureAPI",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustCaptureAPI-100.21.0.xcframework.zip",
-            checksum: "260617eace62a1c4bec31050fb6a4bdecc3c166876cab90c2ab4a073de7b5a37"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustCaptureAPI-100.21.1.xcframework.zip",
+            checksum: "6961429d5749b0fe49e2bf21e74c225049d68a5d241b2bcac006694794eb70eb"
         ),
         .binaryTarget(
             name: "EntrustIdv",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustIdv-100.21.0.xcframework.zip",
-            checksum: "e2acaf82e6d304944c0c6f773d625ff3d777d6fd9f7a2935691937bd8691ed9b"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustIdv-100.21.1.xcframework.zip",
+            checksum: "9a1ac843ab55b56826ef82f58a1aa0cb64b1810ff5431e16c4cdf3afe7451ffb"
         ),
         .binaryTarget(
             name: "EntrustIdvTrial",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustIdvTrial-100.21.0.xcframework.zip",
-            checksum: "a48a7c5bf39ac7ae1bf7f3f363731f9e3bb438647fabc1e66191c930dbd97e7b"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/EntrustIdvTrial-100.21.1.xcframework.zip",
+            checksum: "fe05eb1cdb9559c63a71eb99b64d754046cf01344cf55ea5fca3ae7d79f2d919"
         ),
         .binaryTarget(
             name: "TranslationKeys",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/TranslationKeys-100.21.0.xcframework.zip",
-            checksum: "0c2938aac599d59be48de9848bfaaaef4d2ba10de047d768dbb173fd212425c5"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/TranslationKeys-100.21.1.xcframework.zip",
+            checksum: "59b64c5728868c291cd02eaa34443ff9f02185308877a88f86268a69e9dadf35"
         ),
         .binaryTarget(
             name: "UITokens",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/UITokens-100.21.0.xcframework.zip",
-            checksum: "3819a00e39907160ab35348bdbbc116d95a90ffb9d08452dc5422a84cd046592"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/UITokens-100.21.1.xcframework.zip",
+            checksum: "1b9c64c23ab4c709d676ec31c64f73806c9b96a579d74f286c5f5411d2dcb25f"
         ),
         .binaryTarget(
             name: "Welcome",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Welcome-100.21.0.xcframework.zip",
-            checksum: "f4ab83fcb65edc931746ddc7d1093e20df1c49b2bd6251f17382830d12b71e8e"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Welcome-100.21.1.xcframework.zip",
+            checksum: "7170ee15e56a98bc4343eb0659c47a3d3b30592a853f8876b5f5206a5e30cd3b"
         ),
         .binaryTarget(
             name: "FacePhoto",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/FacePhoto-100.21.0.xcframework.zip",
-            checksum: "0f0dba430e107ea35ace3d67521b4fbb20ba5d5b680afbcb416544aebdeb7a5e"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/FacePhoto-100.21.1.xcframework.zip",
+            checksum: "943ece467cf99db3b00d0e704d2b9830e016690b25e847568321588be7f3c5ce"
         ),
         .binaryTarget(
             name: "FaceMotion",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/FaceMotion-100.21.0.xcframework.zip",
-            checksum: "a3981a2d1e5460f63376dd7ad5d8f3b4968e7f08346dc5c4027ceb8fa6b0eaa1"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/FaceMotion-100.21.1.xcframework.zip",
+            checksum: "20eca0ce507d5c180eb46677d43afbe61199d00c4d85cf0089bd4feb4039e293"
         ),
         .binaryTarget(
             name: "Document",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Document-100.21.0.xcframework.zip",
-            checksum: "0ff38f6fa758230d49ba94fce1de381ce5a56d08a9d680fd90742a26d4251e00"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Document-100.21.1.xcframework.zip",
+            checksum: "b738c226eb8cc15493ffa624a28924f78b3ec763d334fb03c8896c29821b44c2"
         ),
         .binaryTarget(
             name: "NFC",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/NFC-100.21.0.xcframework.zip",
-            checksum: "33105a226d0fee2a4db9d8b2ff01fd5ba9ff3b75daa01d31c73ebea3f977003b"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/NFC-100.21.1.xcframework.zip",
+            checksum: "9af226e12314f6d386145ab4620b7c6cb13d588df55c305ca545af52bcbed24b"
         ),
         .binaryTarget(
             name: "NFCEmbeddedOpenSSL",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/NFC-EmbeddedOpenSSL-100.21.0.xcframework.zip",
-            checksum: "f81e7a96395194da8315a505102f9fa35aa6567ad783f5774cfab5e397f16131"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/NFC-EmbeddedOpenSSL-100.21.1.xcframework.zip",
+            checksum: "9f61e277ebee049a71acdf37faff4fdcfca13d949009fffdf7cfb9220eea45c1"
         ),
         .binaryTarget(
             name: "BiometricToken",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/BiometricToken-100.21.0.xcframework.zip",
-            checksum: "91c1ec121352251fe9319fb851d4676b17ae2ac6cf6536b1f2baa5642de17e6e"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/BiometricToken-100.21.1.xcframework.zip",
+            checksum: "a3c7271cd1a9eb18ddd36adc07fc2ef267cbaa25825eaf9eafc4a7e64cb56c1d"
         ),
         .binaryTarget(
             name: "Consent",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Consent-100.21.0.xcframework.zip",
-            checksum: "1c3c36d3973e24a334d5a15884e7377ecb4838001f825eb577d212eceaf3d38a"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Consent-100.21.1.xcframework.zip",
+            checksum: "8ecf7607c95e92aafb73fb63a567a61aa6f8dcb8f421716c1887bea3199854ca"
         ),
         .binaryTarget(
             name: "Retry",
-            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Retry-100.21.0.xcframework.zip",
-            checksum: "23620ac6b802ada48a3791e4d9649daebfe4c9808430eee30f3d0495ef666e28"
+            url: "https://onfido-sdks.s3.eu-west-1.amazonaws.com/ios/flex/Retry-100.21.1.xcframework.zip",
+            checksum: "d03a4617cbb402728a8a0fd6b3c162cdbe74b633e3e56e780310fdf21ce76c2e"
         ),
         .target(
             name: "NFCDependencies",

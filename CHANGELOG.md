@@ -1,3 +1,17 @@
+## 100.21.1
+
+### Fixed
+
+- Fixed a bug where document videos were captured when not required
+- Fixed Namibia, Central African Republic, Lesotho, Somalia, Suriname and Trinidad and Tobago missing from the country list in the country and document selection screens
+- Fixed the missing Trinidad and Tobago flag in the country selection screen
+- Fixed the theme branding not being shown on the document, selfie and motion capture screens
+- Fixed VoiceOver not announcing the error message when an NFC chip scan fails, and added an error or success prefix to the NFC scan sheet announcements
+- Permission screen banners now use the info style and read as Information
+- Fixed the theme branding (text and SVG logo) not being shown in the footer of native screens, such as the welcome screen
+- Fixed Classic steps with a custom `key` missing from the `onComplete` results.
+- Connectivity failures, such as starting the SDK offline, now end the flow with `networkException` instead of `initialisationInvalid` or `genericException`, matching Android.
+
 ## 100.21.0
 
 ### Added
